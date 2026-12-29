@@ -1,0 +1,17 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="splitscreen"
+version="1.0.0"
+displayName="Couch Splitscreen"
+displayTest="IGNORE_ALL_VERSION"
+description="Two player local co-op: one on keyboard and mouse, one on a controller."
+
+[[dependencies.splitscreen]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.20.2)"
+ordering="NONE"
+side="CLIENT"

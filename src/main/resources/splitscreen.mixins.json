@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.splitscreen.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "splitscreen.refmap.json",
+  "client": [
+    "AbstractClientPlayerMixin",
+    "InputConstantsMixin",
+    "KeyMappingAccessor",
+    "LoginMixin",
+    "MouseHandlerAccessor",
+    "MouseHandlerMixin",
+    "PlayerInfoMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
